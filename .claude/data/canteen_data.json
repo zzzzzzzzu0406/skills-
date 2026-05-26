@@ -1,0 +1,237 @@
+{
+  "canteens": [
+    {
+      "name": "第一食堂",
+      "floors": ["一楼", "二楼"],
+      "windows": [
+        {
+          "id": "w1",
+          "name": "川湘风味",
+          "floor": "一楼",
+          "location": "进门左手边第3个窗口",
+          "tags": ["辣", "重口味", "下饭"],
+          "price_range": "12-18元",
+          "avg_rating": 4.2,
+          "speed": "快",
+          "dishes": [
+            { "name": "水煮肉片", "price": 16, "spicy": 5, "rating": 4.5, "minefield": false, "comments": "肉片嫩滑，辣度够劲，配米饭一绝" },
+            { "name": "麻辣香锅", "price": 18, "spicy": 5, "rating": 4.3, "minefield": false, "comments": "自选菜品，人均18吃到撑" },
+            { "name": "回锅肉", "price": 15, "spicy": 3, "rating": 4.0, "minefield": false, "comments": "经典川味，肥而不腻" },
+            { "name": "辣子鸡丁", "price": 14, "spicy": 4, "rating": 3.8, "minefield": false, "comments": "鸡肉略干，但味道还行" },
+            { "name": "麻婆豆腐盖饭", "price": 12, "spicy": 4, "rating": 4.1, "minefield": false, "comments": "性价比之王，豆腐很入味" },
+            { "name": "水煮鱼", "price": 18, "spicy": 5, "rating": 3.2, "minefield": true, "comments": "⚠️ 鱼片少得可怜，大半盆豆芽，别点！" }
+          ]
+        },
+        {
+          "id": "w2",
+          "name": "粤式烧腊",
+          "floor": "一楼",
+          "location": "进门右手边第1个窗口",
+          "tags": ["清淡", "广式", "烧腊"],
+          "price_range": "13-20元",
+          "avg_rating": 4.5,
+          "speed": "中等",
+          "dishes": [
+            { "name": "叉烧饭", "price": 15, "spicy": 0, "rating": 4.6, "minefield": false, "comments": "蜜汁叉烧，甜香入味，排队王" },
+            { "name": "烧鸭饭", "price": 16, "spicy": 0, "rating": 4.4, "minefield": false, "comments": "皮脆肉嫩，配酸梅酱绝了" },
+            { "name": "白切鸡饭", "price": 14, "spicy": 0, "rating": 4.3, "minefield": false, "comments": "鸡肉鲜嫩，姜葱蘸料是灵魂" },
+            { "name": "豉汁排骨饭", "price": 18, "spicy": 1, "rating": 4.2, "minefield": false, "comments": "排骨软烂，豆豉味足" },
+            { "name": "烧鹅饭", "price": 20, "spicy": 0, "rating": 3.0, "minefield": true, "comments": "⚠️ 贵且肥，性价比极低，不如吃烧鸭" }
+          ]
+        },
+        {
+          "id": "w3",
+          "name": "北方饺子馆",
+          "floor": "一楼",
+          "location": "中间走廊尽头",
+          "tags": ["面食", "饺子", "实惠"],
+          "price_range": "8-15元",
+          "avg_rating": 4.0,
+          "speed": "中等",
+          "dishes": [
+            { "name": "猪肉白菜饺子(大份)", "price": 12, "spicy": 0, "rating": 4.2, "minefield": false, "comments": "皮薄馅大，手工现包" },
+            { "name": "牛肉拉面", "price": 13, "spicy": 1, "rating": 4.0, "minefield": false, "comments": "汤鲜面筋道，冬天来一碗很暖" },
+            { "name": "韭菜鸡蛋饺子", "price": 10, "spicy": 0, "rating": 3.8, "minefield": false, "comments": "素的也好吃，蘸醋更香" },
+            { "name": "炸酱面", "price": 12, "spicy": 1, "rating": 3.9, "minefield": false, "comments": "酱香浓郁，黄瓜丝解腻" },
+            { "name": "酸汤水饺", "price": 13, "spicy": 2, "rating": 2.8, "minefield": true, "comments": "⚠️ 汤是酸的但饺子没味道，不如点普通水饺自己加醋" }
+          ]
+        },
+        {
+          "id": "w4",
+          "name": "麻辣烫/冒菜",
+          "floor": "二楼",
+          "location": "电梯口正对",
+          "tags": ["辣", "自选", "丰俭由人"],
+          "price_range": "10-20元(按重量)",
+          "avg_rating": 4.1,
+          "speed": "慢(高峰期排队)",
+          "dishes": [
+            { "name": "自选麻辣烫", "price": 14, "spicy": 4, "rating": 4.2, "minefield": false, "comments": "菜品种类多，汤底浓郁，按重量计价" },
+            { "name": "自选冒菜", "price": 15, "spicy": 5, "rating": 4.0, "minefield": false, "comments": "比麻辣烫更辣更油，川渝人狂喜" },
+            { "name": "骨汤麻辣烫(不辣版)", "price": 14, "spicy": 0, "rating": 3.8, "minefield": false, "comments": "不吃辣星人的福音，骨汤很鲜" }
+          ]
+        },
+        {
+          "id": "w5",
+          "name": "韩式料理",
+          "floor": "二楼",
+          "location": "最里面左手边",
+          "tags": ["韩式", "甜辣", "锅物"],
+          "price_range": "14-22元",
+          "avg_rating": 3.9,
+          "speed": "中等",
+          "dishes": [
+            { "name": "韩式拌饭", "price": 16, "spicy": 2, "rating": 4.1, "minefield": false, "comments": "配料丰富，辣酱自己加，溏心蛋是亮点" },
+            { "name": "部队锅(小份)", "price": 20, "spicy": 3, "rating": 3.9, "minefield": false, "comments": "两三个人share刚好，拉面+年糕+午餐肉" },
+            { "name": "韩式炸鸡饭", "price": 18, "spicy": 2, "rating": 4.0, "minefield": false, "comments": "甜辣酱裹得均匀，鸡肉多汁" },
+            { "name": "大酱汤", "price": 14, "spicy": 2, "rating": 2.5, "minefield": true, "comments": "⚠️ 咸到怀疑人生，喝完要灌三杯水，慎点！" }
+          ]
+        },
+        {
+          "id": "w6",
+          "name": "自选快餐",
+          "floor": "一楼",
+          "location": "正门进去直走",
+          "tags": ["家常", "快速", "选择多"],
+          "price_range": "8-14元(两荤一素)",
+          "avg_rating": 3.7,
+          "speed": "很快",
+          "dishes": [
+            { "name": "两荤一素套餐", "price": 12, "spicy": 1, "rating": 3.7, "minefield": false, "comments": "每天换菜单，高峰期不用等，赶课首选" },
+            { "name": "红烧肉", "price": 8, "spicy": 0, "rating": 3.9, "minefield": false, "comments": "肥瘦相间，偶尔偏甜" },
+            { "name": "番茄炒蛋", "price": 6, "spicy": 0, "rating": 3.8, "minefield": false, "comments": "家常味道，不会出错" },
+            { "name": "鱼香肉丝", "price": 8, "spicy": 2, "rating": 3.0, "minefield": true, "comments": "⚠️ 只有酸没有鱼香，肉丝疑似面筋伪装" }
+          ]
+        },
+        {
+          "id": "w7",
+          "name": "清真拉面",
+          "floor": "二楼",
+          "location": "楼梯口右手边",
+          "tags": ["清真", "面食", "牛羊肉"],
+          "price_range": "12-20元",
+          "avg_rating": 4.3,
+          "speed": "快",
+          "dishes": [
+            { "name": "兰州牛肉面", "price": 13, "spicy": 2, "rating": 4.5, "minefield": false, "comments": "一清二白三红四绿五黄，汤头一绝" },
+            { "name": "大盘鸡拌面", "price": 17, "spicy": 4, "rating": 4.3, "minefield": false, "comments": "分量巨大，鸡肉+土豆+宽面，两人管饱" },
+            { "name": "羊肉泡馍", "price": 20, "spicy": 1, "rating": 4.0, "minefield": false, "comments": "冬天限定，汤浓肉香" },
+            { "name": "牛肉炒拉条", "price": 15, "spicy": 2, "rating": 4.1, "minefield": false, "comments": "面劲道，锅气足" }
+          ]
+        },
+        {
+          "id": "w8",
+          "name": "盖浇饭专门店",
+          "floor": "一楼",
+          "location": "食堂最左侧",
+          "tags": ["盖饭", "家常", "饱腹"],
+          "price_range": "10-15元",
+          "avg_rating": 3.6,
+          "speed": "快",
+          "dishes": [
+            { "name": "宫保鸡丁盖饭", "price": 14, "spicy": 2, "rating": 3.8, "minefield": false, "comments": "花生脆、鸡肉嫩，甜辣适中" },
+            { "name": "红烧牛肉盖饭", "price": 15, "spicy": 1, "rating": 3.6, "minefield": false, "comments": "肉量一般但味道可以" },
+            { "name": "西红柿鸡蛋盖饭", "price": 10, "spicy": 0, "rating": 3.5, "minefield": false, "comments": "安全牌，不会惊艳也不会翻车" },
+            { "name": "咖喱鸡盖饭", "price": 13, "spicy": 2, "rating": 2.2, "minefield": true, "comments": "⚠️ 咖喱是拿粉冲的，稀得像汤，鸡肉还带血丝！" }
+          ]
+        },
+        {
+          "id": "w9",
+          "name": "砂锅/煲仔",
+          "floor": "二楼",
+          "location": "最右侧角落",
+          "tags": ["砂锅", "煲类", "暖和"],
+          "price_range": "14-22元",
+          "avg_rating": 4.0,
+          "speed": "慢(现做)",
+          "dishes": [
+            { "name": "腊味煲仔饭", "price": 18, "spicy": 0, "rating": 4.4, "minefield": false, "comments": "锅巴脆香，腊肠腊肉双拼，淋上酱油拌开绝了" },
+            { "name": "砂锅米线", "price": 14, "spicy": 2, "rating": 3.9, "minefield": false, "comments": "滚烫上桌，配料多，冬天吃很暖" },
+            { "name": "排骨煲仔饭", "price": 17, "spicy": 1, "rating": 4.0, "minefield": false, "comments": "排骨软烂脱骨，米饭吸饱汤汁" },
+            { "name": "砂锅粥", "price": 15, "spicy": 0, "rating": 3.0, "minefield": true, "comments": "⚠️ 米少水多，喝了个寂寞，不如去校外粥店" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "第二食堂",
+      "floors": ["一楼", "二楼"],
+      "windows": [
+        {
+          "id": "w10",
+          "name": "铁板烧",
+          "floor": "一楼",
+          "location": "进门正对",
+          "tags": ["铁板", "现做", "烟火气"],
+          "price_range": "15-22元",
+          "avg_rating": 4.3,
+          "speed": "中等",
+          "dishes": [
+            { "name": "铁板牛肉饭", "price": 18, "spicy": 2, "rating": 4.5, "minefield": false, "comments": "牛肉在铁板上滋滋作响，黑椒汁是灵魂" },
+            { "name": "铁板照烧鸡腿饭", "price": 16, "spicy": 1, "rating": 4.3, "minefield": false, "comments": "鸡腿肉嫩，照烧汁甜咸刚好" },
+            { "name": "铁板鱿鱼饭", "price": 17, "spicy": 3, "rating": 4.1, "minefield": false, "comments": "鱿鱼Q弹，辣味过瘾" },
+            { "name": "铁板豆腐饭", "price": 12, "spicy": 1, "rating": 3.9, "minefield": false, "comments": "素食友好，豆腐外焦里嫩" },
+            { "name": "铁板炒面", "price": 15, "spicy": 2, "rating": 2.9, "minefield": true, "comments": "⚠️ 面是预煮的，上铁板走个过场，不如路边摊" }
+          ]
+        },
+        {
+          "id": "w11",
+          "name": "云南过桥米线",
+          "floor": "二楼",
+          "location": "电梯左侧",
+          "tags": ["云南", "米线", "汤鲜"],
+          "price_range": "13-20元",
+          "avg_rating": 4.1,
+          "speed": "中等",
+          "dishes": [
+            { "name": "经典过桥米线", "price": 16, "spicy": 1, "rating": 4.2, "minefield": false, "comments": "滚汤烫熟配料，仪式感满满" },
+            { "name": "酸汤米线", "price": 14, "spicy": 3, "rating": 4.0, "minefield": false, "comments": "酸辣开胃，夏天吃很爽" },
+            { "name": "小锅米线", "price": 13, "spicy": 2, "rating": 4.1, "minefield": false, "comments": "铜锅上桌，配料丰富" },
+            { "name": "鲜花饼", "price": 6, "spicy": 0, "rating": 3.2, "minefield": true, "comments": "⚠️ 不是现烤的，皮硬馅干，还不如买袋装的" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "第三食堂(教工食堂)",
+      "floors": ["一楼"],
+      "windows": [
+        {
+          "id": "w12",
+          "name": "轻食沙拉吧",
+          "floor": "一楼",
+          "location": "进门右侧",
+          "tags": ["轻食", "健康", "减肥"],
+          "price_range": "15-25元",
+          "avg_rating": 4.0,
+          "speed": "快",
+          "dishes": [
+            { "name": "自选沙拉", "price": 18, "spicy": 0, "rating": 4.0, "minefield": false, "comments": "蔬菜新鲜，鸡胸肉不柴，酱料自选" },
+            { "name": "藜麦碗", "price": 20, "spicy": 0, "rating": 4.2, "minefield": false, "comments": "藜麦+牛油果+溏心蛋，健康又饱腹" },
+            { "name": "酸奶水果捞", "price": 12, "spicy": 0, "rating": 3.8, "minefield": false, "comments": "饭后甜点，水果新鲜" },
+            { "name": "代餐奶昔", "price": 15, "spicy": 0, "rating": 2.0, "minefield": true, "comments": "⚠️ 30块的粉冲的卖你15块，真·智商税" }
+          ]
+        }
+      ]
+    }
+  ],
+  "minefield_leaderboard": [
+    { "rank": 1, "dish": "咖喱鸡盖饭", "window": "盖浇饭专门店", "reason": "咖喱稀如水，鸡肉带血丝", "votes": 87, "tag": "💀 生化武器" },
+    { "rank": 2, "dish": "大酱汤", "window": "韩式料理", "reason": "咸到需要透析", "votes": 73, "tag": "🧂 盐王爷" },
+    { "rank": 3, "dish": "水煮鱼", "window": "川湘风味", "reason": "鱼片消失术，豆芽开会", "votes": 65, "tag": "🎣 诈骗鱼" },
+    { "rank": 4, "dish": "铁板炒面", "window": "铁板烧", "reason": "预煮面走个过场", "votes": 58, "tag": "🎭 演员的诞生" },
+    { "rank": 5, "dish": "砂锅粥", "window": "砂锅/煲仔", "reason": "喝了个寂寞", "votes": 52, "tag": "💧 水饱" },
+    { "rank": 6, "dish": "代餐奶昔", "window": "轻食沙拉吧", "reason": "粉冲的卖15", "votes": 49, "tag": "💰 智商税收割机" },
+    { "rank": 7, "dish": "烧鹅饭", "window": "粤式烧腊", "reason": "贵+肥，性价比极低", "votes": 44, "tag": "📉 韭菜套餐" },
+    { "rank": 8, "dish": "鱼香肉丝", "window": "自选快餐", "reason": "疑似面筋冒充肉丝", "votes": 41, "tag": "🕵️ 真假肉丝" },
+    { "rank": 9, "dish": "酸汤水饺", "window": "北方饺子馆", "reason": "汤酸饺子无味", "votes": 38, "tag": "🥟 分裂饺子" },
+    { "rank": 10, "dish": "鲜花饼", "window": "云南过桥米线", "reason": "皮硬馅干非现烤", "votes": 35, "tag": "🌸 昨日黄花" }
+  ],
+  "hall_of_fame": [
+    { "dish": "叉烧饭", "window": "粤式烧腊", "rating": 4.6, "quote": "排队排到门口也要吃" },
+    { "dish": "兰州牛肉面", "window": "清真拉面", "rating": 4.5, "quote": "一清二白三红四绿五黄" },
+    { "dish": "水煮肉片", "window": "川湘风味", "rating": 4.5, "quote": "下饭神器" },
+    { "dish": "铁板牛肉饭", "window": "铁板烧", "rating": 4.5, "quote": "黑椒汁是灵魂" },
+    { "dish": "腊味煲仔饭", "window": "砂锅/煲仔", "rating": 4.4, "quote": "锅巴脆香，淋酱油绝了" }
+  ]
+}

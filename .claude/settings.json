@@ -1,0 +1,8 @@
+{
+  "skills": {
+    "canteen": {
+      "path": ".claude/skills/canteen.md",
+      "description": "食堂智能推荐 — 按口味/预算推荐窗口菜品，附带学长踩雷榜"
+    }
+  }
+}
