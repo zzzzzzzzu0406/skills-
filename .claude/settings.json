@@ -1,8 +1,16 @@
 {
   "skills": {
     "canteen": {
-      "path": ".claude/skills/canteen.md",
+      "path": ".claude/skills/hdu-canteen-radar/SKILL.md",
       "description": "食堂智能推荐 — 按口味/预算推荐窗口菜品，附带学长踩雷榜"
+    },
+    "lost-and-found": {
+      "path": ".claude/skills/hdu-lost-and-found/SKILL.md",
+      "description": "杭电校园失物招领助手，登记丢失/捡到物品，智能匹配"
+    },
+    "course-radar": {
+      "path": ".claude/skills/hdu-course-radar/SKILL.md",
+      "description": "杭电选课推荐避雷助手 — 查课程/老师评价，包括给分、作业量、签到、讲课质量"
     }
   }
 }

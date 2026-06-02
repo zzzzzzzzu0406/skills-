@@ -1,0 +1,1127 @@
+{
+  "courses": [
+    {
+      "course_name": "浙江传统文化",
+      "teacher_name": "夏勇",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "超好",
+      "homework_load": "极少",
+      "checkin": "从不",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "简单",
+      "exam_format": "论文",
+      "tags": [
+        "水课",
+        "神仙课程",
+        "强烈推荐"
+      ]
+    },
+    {
+      "course_name": "唐诗宋词鉴赏",
+      "teacher_name": "赫广霖",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "明确划",
+      "interesting": "还不错",
+      "exam_difficulty": "简单",
+      "exam_format": "论文",
+      "tags": [
+        "给分高",
+        "别抄袭",
+        "推荐"
+      ]
+    },
+    {
+      "course_name": "宋代文化词学",
+      "teacher_name": "赫广霖",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "明确划",
+      "interesting": "还不错",
+      "exam_difficulty": "简单",
+      "exam_format": "论文",
+      "tags": [
+        "给分高",
+        "别抄袭",
+        "推荐"
+      ]
+    },
+    {
+      "course_name": "《道德经》的当代价值解读",
+      "teacher_name": "郑建功",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "较好",
+      "homework_load": "中等",
+      "checkin": "经常",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "中等",
+      "exam_format": "论文",
+      "tags": [
+        "回答问题加分",
+        "别玩手机",
+        "老师还行"
+      ]
+    },
+    {
+      "course_name": "外国文学作品选读",
+      "teacher_name": "倪志娟",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "给分不错",
+        "有争议",
+        "别全信"
+      ]
+    },
+    {
+      "course_name": "食品营养与健康",
+      "teacher_name": "吴卫红",
+      "course_type": "通识选修",
+      "module": "科技",
+      "score_given": "较好",
+      "homework_load": "多",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "简单",
+      "exam_format": "论文",
+      "tags": [
+        "作业多",
+        "水课",
+        "养生"
+      ]
+    },
+    {
+      "course_name": "现代生命科学导论",
+      "teacher_name": "刘珂舟/范珊慧",
+      "course_type": "通识选修",
+      "module": "科技",
+      "score_given": "较好",
+      "homework_load": "中等",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "中等",
+      "exam_format": "论文",
+      "tags": [
+        "给分高",
+        "讲生物仪器",
+        "上课没事"
+      ]
+    },
+    {
+      "course_name": "居室污染与人体健康",
+      "teacher_name": "刘娟娟",
+      "course_type": "通识选修",
+      "module": "科技",
+      "score_given": "超好",
+      "homework_load": "中等",
+      "checkin": "每次",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "给分高",
+        "别旷课",
+        "带善人"
+      ]
+    },
+    {
+      "course_name": "化学与社会",
+      "teacher_name": "殷好勇/聂秋林",
+      "course_type": "通识选修",
+      "module": "科技",
+      "score_given": "较好",
+      "homework_load": "少",
+      "checkin": "从不",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "简单",
+      "exam_format": "论文",
+      "tags": [
+        "水课",
+        "不点名",
+        "给分不错"
+      ]
+    },
+    {
+      "course_name": "戏曲鉴赏",
+      "teacher_name": "陈丹丹",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "超好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "明确划",
+      "interesting": "还不错",
+      "exam_difficulty": "简单",
+      "exam_format": "开卷",
+      "tags": [
+        "给分高",
+        "作业少",
+        "水课"
+      ]
+    },
+    {
+      "course_name": "舞蹈作品鉴赏",
+      "teacher_name": "彭渊",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "给分不错",
+        "作业少",
+        "推荐"
+      ]
+    },
+    {
+      "course_name": "世界文化艺术之旅",
+      "teacher_name": "吕东方",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "给分不错",
+        "作业少",
+        "推荐"
+      ]
+    },
+    {
+      "course_name": "中国建筑设计赏析",
+      "teacher_name": "王蓉",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "较好",
+      "homework_load": "中等",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "很有趣",
+      "exam_difficulty": "简单",
+      "exam_format": "大作业",
+      "tags": [
+        "好玩",
+        "给分不错",
+        "推荐"
+      ]
+    },
+    {
+      "course_name": "影视佳作鉴赏",
+      "teacher_name": "盛晨",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "一般",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "简单",
+      "exam_format": "开卷",
+      "tags": [
+        "给分高",
+        "水课"
+      ]
+    },
+    {
+      "course_name": "法律与中国问题",
+      "teacher_name": "陈伟华",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "很有趣",
+      "exam_difficulty": "简单",
+      "exam_format": "论文",
+      "tags": [
+        "给分不错",
+        "有意思",
+        "可水可学"
+      ]
+    },
+    {
+      "course_name": "劳动合同法热点案例分析",
+      "teacher_name": "王丹丹",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "超好",
+      "homework_load": "中等",
+      "checkin": "偶尔",
+      "teaching_quality": "超棒",
+      "final_hint": "暗示范围",
+      "interesting": "很有趣",
+      "exam_difficulty": "简单",
+      "exam_format": "小组展示",
+      "tags": [
+        "给分高",
+        "翻转课堂",
+        "老师有趣",
+        "学得到东西",
+        "强烈推荐"
+      ]
+    },
+    {
+      "course_name": "养生瑜伽",
+      "teacher_name": "颜意娜",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "较好",
+      "homework_load": "中等",
+      "checkin": "经常",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "无考试",
+      "tags": [
+        "事有点多",
+        "喜欢瑜伽可选"
+      ]
+    },
+    {
+      "course_name": "爱情社会学",
+      "teacher_name": "徐明宏",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "一般",
+      "homework_load": "多",
+      "checkin": "经常",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "中等",
+      "exam_format": "小组展示",
+      "tags": [
+        "内容丰富",
+        "作业多",
+        "互动多"
+      ]
+    },
+    {
+      "course_name": "法律心理学",
+      "teacher_name": "姜丽娜",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "超好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "超棒",
+      "final_hint": "暗示范围",
+      "interesting": "很有趣",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "给分高",
+        "轻松有趣",
+        "神仙课程",
+        "强烈推荐"
+      ]
+    },
+    {
+      "course_name": "婚姻家庭继承法",
+      "teacher_name": "待补充",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "简单",
+      "exam_format": "论文",
+      "tags": [
+        "给分不错",
+        "案例分析"
+      ]
+    },
+    {
+      "course_name": "世界经济与中国模式",
+      "teacher_name": "尹国俊",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "较好",
+      "homework_load": "中等",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "简单",
+      "exam_format": "论文",
+      "tags": [
+        "讲课好玩",
+        "想水不推荐",
+        "感兴趣可选"
+      ]
+    },
+    {
+      "course_name": "新闻学入门",
+      "teacher_name": "江黎黎",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "开卷",
+      "tags": [
+        "给分不错",
+        "新闻学知识"
+      ]
+    },
+    {
+      "course_name": "社会学",
+      "teacher_name": "褚倩",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "很有趣",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "老师可爱",
+        "上课有意思"
+      ]
+    },
+    {
+      "course_name": "新媒体发展概况",
+      "teacher_name": "张瑞静",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "开卷",
+      "tags": [
+        "给分不错",
+        "新媒体内容"
+      ]
+    },
+    {
+      "course_name": "世界政治经济与国际关系",
+      "teacher_name": "方建中",
+      "course_type": "通识选修",
+      "module": "国际视野",
+      "score_given": "超好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "超棒",
+      "final_hint": "暗示范围",
+      "interesting": "很有趣",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "给分高",
+        "老师有才",
+        "难抢",
+        "强烈推荐"
+      ]
+    },
+    {
+      "course_name": "WTO与全球化资本投资",
+      "teacher_name": "高新华",
+      "course_type": "通识选修",
+      "module": "国际视野",
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "开卷",
+      "tags": [
+        "给分不错",
+        "轻松"
+      ]
+    },
+    {
+      "course_name": "法国文化概述",
+      "teacher_name": "石冰怡",
+      "course_type": "通识选修",
+      "module": "国际视野",
+      "score_given": "一般",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "小组展示",
+      "tags": [
+        "老师还不错",
+        "可能不开课了"
+      ]
+    },
+    {
+      "course_name": "形体（女）",
+      "teacher_name": "颜意娜",
+      "course_type": "体育",
+      "module": null,
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "无考试",
+      "tags": [
+        "老师好",
+        "有点累",
+        "小组合作"
+      ]
+    },
+    {
+      "course_name": "乒乓球（女）",
+      "teacher_name": "陈雯妍",
+      "course_type": "体育",
+      "module": null,
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "从不",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "无考试",
+      "tags": [
+        "不点名",
+        "自己打",
+        "水课"
+      ]
+    },
+    {
+      "course_name": "足球（女）",
+      "teacher_name": "董加贝",
+      "course_type": "体育",
+      "module": null,
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "简单",
+      "exam_format": "论文",
+      "tags": [
+        "水课",
+        "不用约课",
+        "考试简单",
+        "推荐绕杆"
+      ]
+    },
+    {
+      "course_name": "网球（女）",
+      "teacher_name": "童慧儿",
+      "course_type": "体育",
+      "module": null,
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "中等",
+      "exam_format": "无考试",
+      "tags": [
+        "发球考试",
+        "动作分高"
+      ]
+    },
+    {
+      "course_name": "无线电测向（男）",
+      "teacher_name": "童慧儿",
+      "course_type": "体育",
+      "module": null,
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "好玩",
+        "校园跑",
+        "不累"
+      ]
+    },
+    {
+      "course_name": "排球（男）",
+      "teacher_name": "徐文祥",
+      "course_type": "体育",
+      "module": null,
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "简单",
+      "exam_format": "论文",
+      "tags": [
+        "找好大腿",
+        "考试简单"
+      ]
+    },
+    {
+      "course_name": "思想道德修养与法律基础",
+      "teacher_name": "钱卉",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "一般",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "讲得不错",
+        "推荐"
+      ]
+    },
+    {
+      "course_name": "思想道德修养与法律基础",
+      "teacher_name": "鲁贵宝",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "一般",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "有口皆碑",
+        "好老师",
+        "推荐"
+      ]
+    },
+    {
+      "course_name": "思想道德修养与法律基础",
+      "teacher_name": "张爱芳",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "一般",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "有口皆碑",
+        "好老师",
+        "推荐"
+      ]
+    },
+    {
+      "course_name": "思想道德修养与法律基础",
+      "teacher_name": "张扬金",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "一般",
+      "homework_load": "少",
+      "checkin": "偶尔",
+      "teaching_quality": "一般",
+      "final_hint": "暗示范围",
+      "interesting": "一般",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "有点无聊",
+        "事少",
+        "中规中矩"
+      ]
+    },
+    {
+      "course_name": "中国近现代史纲要",
+      "teacher_name": "钱卉",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "一般",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "讲得不错",
+        "推荐"
+      ]
+    },
+    {
+      "course_name": "中国近现代史纲要",
+      "teacher_name": "鲁贵宝",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "一般",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "有口皆碑",
+        "好老师",
+        "推荐"
+      ]
+    },
+    {
+      "course_name": "中国近现代史纲要",
+      "teacher_name": "张爱芳",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "一般",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "有口皆碑",
+        "好老师",
+        "推荐"
+      ]
+    },
+    {
+      "course_name": "中国近现代史纲要",
+      "teacher_name": "张扬金",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "一般",
+      "homework_load": "少",
+      "checkin": "偶尔",
+      "teaching_quality": "一般",
+      "final_hint": "暗示范围",
+      "interesting": "一般",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "有点无聊",
+        "事少",
+        "中规中矩"
+      ]
+    },
+    {
+      "course_name": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher_name": "钱卉",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "一般",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "讲得不错",
+        "推荐"
+      ]
+    },
+    {
+      "course_name": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher_name": "鲁贵宝",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "一般",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "有口皆碑",
+        "好老师",
+        "推荐"
+      ]
+    },
+    {
+      "course_name": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher_name": "张爱芳",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "一般",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "有口皆碑",
+        "好老师",
+        "推荐"
+      ]
+    },
+    {
+      "course_name": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher_name": "张扬金",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "一般",
+      "homework_load": "少",
+      "checkin": "偶尔",
+      "teaching_quality": "一般",
+      "final_hint": "暗示范围",
+      "interesting": "一般",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "有点无聊",
+        "事少",
+        "中规中矩"
+      ]
+    },
+    {
+      "course_name": "马克思主义基本原理",
+      "teacher_name": "钱卉",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "一般",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "讲得不错",
+        "推荐"
+      ]
+    },
+    {
+      "course_name": "马克思主义基本原理",
+      "teacher_name": "鲁贵宝",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "一般",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "有口皆碑",
+        "好老师",
+        "推荐"
+      ]
+    },
+    {
+      "course_name": "马克思主义基本原理",
+      "teacher_name": "张爱芳",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "一般",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "有口皆碑",
+        "好老师",
+        "推荐"
+      ]
+    },
+    {
+      "course_name": "马克思主义基本原理",
+      "teacher_name": "张扬金",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "一般",
+      "homework_load": "少",
+      "checkin": "偶尔",
+      "teaching_quality": "一般",
+      "final_hint": "暗示范围",
+      "interesting": "一般",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "有点无聊",
+        "事少",
+        "中规中矩"
+      ]
+    },
+    {
+      "course_name": "跨文化交际",
+      "teacher_name": "王一安",
+      "course_type": "通识选修",
+      "module": "国际视野",
+      "score_given": "超好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "超棒",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "神仙课程",
+        "讲得好",
+        "强烈推荐"
+      ]
+    },
+    {
+      "course_name": "中西文明交流",
+      "teacher_name": "王一安",
+      "course_type": "通识选修",
+      "module": "国际视野",
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "超棒",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "讲得好",
+        "老师有东西"
+      ]
+    },
+    {
+      "course_name": "科技英语",
+      "teacher_name": "杨小易",
+      "course_type": "通识选修",
+      "module": "国际视野",
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "超棒",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "讲得好",
+        "有口皆碑",
+        "推荐"
+      ]
+    },
+    {
+      "course_name": "心理学导论",
+      "teacher_name": "徐琳",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "较好",
+      "homework_load": "中等",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "简单",
+      "exam_format": "论文",
+      "tags": [
+        "水课",
+        "心理课通常很水"
+      ]
+    },
+    {
+      "course_name": "心理学导论",
+      "teacher_name": "张瑞睿",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "水课",
+        "心理学理论"
+      ]
+    },
+    {
+      "course_name": "人际交往与团体训练",
+      "teacher_name": "杨怀胜",
+      "course_type": "通识选修",
+      "module": "人文艺术",
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "经常",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较易",
+      "exam_format": "论文",
+      "tags": [
+        "社恐尴尬",
+        "围圈聊天",
+        "看参与度"
+      ]
+    },
+    {
+      "course_name": "高等数学",
+      "teacher_name": "谢强军",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "超棒",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较难",
+      "exam_format": "闭卷",
+      "tags": [
+        "好老师",
+        "讲得好"
+      ]
+    },
+    {
+      "course_name": "高等数学",
+      "teacher_name": "郝乙行",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较难",
+      "exam_format": "闭卷",
+      "tags": [
+        "郑泠然推荐"
+      ]
+    },
+    {
+      "course_name": "高等数学",
+      "teacher_name": "杨建芳",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "较好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较难",
+      "exam_format": "闭卷",
+      "tags": [
+        "严婷推荐"
+      ]
+    },
+    {
+      "course_name": "大学物理",
+      "teacher_name": "陈江星",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "较好",
+      "homework_load": "少",
+      "checkin": "偶尔",
+      "teaching_quality": "超棒",
+      "final_hint": "暗示范围",
+      "interesting": "很有趣",
+      "exam_difficulty": "较难",
+      "exam_format": "闭卷",
+      "tags": [
+        "给分高",
+        "事少",
+        "讲得好",
+        "负责"
+      ]
+    },
+    {
+      "course_name": "大学物理",
+      "teacher_name": "邵春强",
+      "course_type": "必修",
+      "module": null,
+      "score_given": "超好",
+      "homework_load": "极少",
+      "checkin": "偶尔",
+      "teaching_quality": "较好",
+      "final_hint": "暗示范围",
+      "interesting": "还不错",
+      "exam_difficulty": "较难",
+      "exam_format": "闭卷",
+      "tags": [
+        "带善人",
+        "给分高"
+      ]
+    }
+  ]
+}
